@@ -1,0 +1,10 @@
+{
+  "name": "Kunlik Rasxod",
+  "short_name": "Rasxod",
+  "lang": "uz",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#EEF2EF",
+  "theme_color": "#0F3A2C"
+}
